@@ -1,0 +1,2 @@
+script_key = "1xgqfkriac1jd99ui53nxmjk" -- Paste your key here or if the script is free put trial
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/07c66feb0bbcedbf160b4e6102addb20156b9c64344f5428f8adab01b56fd703"))()
